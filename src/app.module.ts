@@ -7,7 +7,9 @@ import { OrganizationsModule } from './modules/organizations/organizations.modul
 @Module({
   imports: [
     ConfigModule.forRoot({ isGlobal: true }),
-    MongooseModule.forRoot(process.env.MONGO_URI ?? 'mongodb://localhost:27017/billing'),
+    MongooseModule.forRoot(
+      process.env.MONGO_URI ?? 'mongodb://localhost:27017/billing',
+    ),
     HealthModule,
     OrganizationsModule,
   ],

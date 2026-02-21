@@ -7,7 +7,8 @@ import { Organization } from './schemas/organization.schema';
 @Injectable()
 export class OrganizationsService {
   constructor(
-    @InjectModel(Organization.name) private readonly orgModel: Model<Organization>,
+    @InjectModel(Organization.name)
+    private readonly orgModel: Model<Organization>,
   ) {}
 
   async create(dto: CreateOrganizationDto) {
