@@ -54,7 +54,7 @@ npm run start:dev
 
 > Target outcome: by the end, you’ll have a portfolio-ready API that demonstrates **MongoDB modeling, aggregations, indexes, and tenant isolation**.
 
-## Milestone 0 — Setup & sanity (2026-02-18)
+## Milestone 0 — Setup & sanity
 - Run with Docker Compose
 - Verify `/health` and `/organizations`
 - Open Mongo Express and confirm documents are created
