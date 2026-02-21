@@ -5,7 +5,7 @@ COPY package.json package-lock.json* ./
 
 # ---- deps ----
 FROM base AS deps
-RUN npm install
+RUN npm install --legacy-peer-deps
 
 # ---- dev ----
 FROM deps AS dev
